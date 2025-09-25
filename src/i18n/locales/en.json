@@ -1,0 +1,234 @@
+{
+  "home": {
+    "title": "🎉 Farha",
+    "subtitle": "Your Palestinian Wedding Planning Companion",
+    "startPlanning": "Start Planning",
+    "services": "Wedding Services", 
+    "budget": "My Budget",
+    "plan": "My Plan",
+    "welcome": "Welcome to Farha - where Palestinian wedding dreams come to life with cultural authenticity and modern convenience.",
+    "description": "Plan your perfect Palestinian wedding celebration with tools that honor tradition while embracing contemporary planning needs."
+  },
+  
+  "navigation": {
+    "home": "Home",
+    "services": "Services", 
+    "plan": "Plan",
+    "budget": "Budget",
+    "traditions": "Traditions",
+    "profile": "Profile"
+  },
+  
+  "wizard": {
+    "title": "Wedding Planning Setup",
+    "subtitle": "Let's create your perfect Palestinian wedding celebration",
+    "date": "Select Wedding Date",
+    "dateDescription": "Choose the special day when you'll celebrate your union with family and community",
+    "location": "Select Location", 
+    "locationDescription": "Choose your celebration city to connect with local vendors and cultural traditions",
+    "budget": "Enter Budget",
+    "budgetDescription": "Set your celebration budget to receive personalized vendor recommendations",
+    "type": "Select Wedding Type",
+    "typeDescription": "Choose your celebration style to ensure vendors match your family's preferences",
+    "services": "Choose Services",
+    "servicesDescription": "Select the wedding services that will make your celebration dreams come true",
+    "next": "Next",
+    "back": "Back",
+    "complete": "Complete Setup",
+    "skipForNow": "Skip for now"
+  },
+  
+  "services": {
+    "title": "Palestinian Wedding Services",
+    "subtitle": "Discover vendors who understand Palestinian wedding traditions",
+    "filterByCity": "Filter by City",
+    "allCities": "All Cities",
+    "searchPlaceholder": "Search wedding services...",
+    "noResults": "No services found matching your criteria",
+    "viewDetails": "View Details",
+    "addToPlan": "Add to Plan",
+    "alreadyAdded": "✓ Added to Plan",
+    "contactVendor": "Contact Vendor",
+    "categories": {
+      "hall": "Wedding Halls",
+      "salon": "Beauty Services", 
+      "planner": "Wedding Planning",
+      "zaffa": "Traditional Entertainment"
+    }
+  },
+  
+  "plan": {
+    "title": "My Wedding Plan",
+    "subtitle": "Your selected services and celebration timeline",
+    "selectedServices": "Selected Services",
+    "noServicesSelected": "No services selected yet",
+    "browseServices": "Browse Wedding Services",
+    "removeService": "Remove from Plan",
+    "confirmRemoval": "Are you sure you want to remove this service from your wedding plan?",
+    "downloadPdf": "Download PDF",
+    "sharePlan": "Share Plan",
+    "totalCost": "Total Cost",
+    "servicesCount": "{{count}} service selected",
+    "servicesCount_plural": "{{count}} services selected"
+  },
+  
+  "budget": {
+    "title": "Wedding Budget",
+    "subtitle": "Track your celebration expenses with cultural guidance",
+    "totalBudget": "Total Budget",
+    "spent": "Spent",
+    "remaining": "Remaining", 
+    "withinBudget": "Within budget! {{amount}} remaining",
+    "overBudget": "Over budget by {{amount}}",
+    "budgetBreakdown": "Budget Breakdown",
+    "noBudgetData": "No budget information available",
+    "addServices": "Add wedding services to see your budget breakdown",
+    "categories": {
+      "hall": "Wedding Hall",
+      "beauty": "Beauty Services",
+      "planning": "Wedding Planning", 
+      "entertainment": "Entertainment",
+      "other": "Other Services"
+    }
+  },
+  
+  "traditions": {
+    "title": "Palestinian Wedding Traditions",
+    "subtitle": "Discover the beautiful customs that make Palestinian weddings special",
+    "learnMore": "Learn More",
+    "addToMyWedding": "Add to My Wedding",
+    "culturalSignificance": "Cultural Significance",
+    "modernAdaptations": "Modern Adaptations",
+    "planningTips": "Planning Tips",
+    "zaffa": {
+      "title": "Zaffa - Traditional Wedding Procession",
+      "description": "A joyful musical procession celebrating your union with traditional Palestinian instruments and community participation."
+    },
+    "dabke": {
+      "title": "Dabke - Traditional Folk Dance", 
+      "description": "Traditional Palestinian line dance that brings families and communities together in celebration of your special day."
+    },
+    "henna": {
+      "title": "Leilat Al-Henna - The Henna Night",
+      "description": "Intimate pre-wedding celebration where women gather to apply henna and share wisdom for married life."
+    }
+  },
+  
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel", 
+    "continue": "Continue",
+    "back": "Back",
+    "next": "Next",
+    "done": "Done",
+    "edit": "Edit",
+    "delete": "Delete",
+    "remove": "Remove",
+    "add": "Add",
+    "close": "Close",
+    "ok": "OK",
+    "yes": "Yes", 
+    "no": "No",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "warning": "Warning",
+    "info": "Information",
+    "required": "Required",
+    "optional": "Optional",
+    "searchPlaceholder": "Search...",
+    "noResults": "No results found",
+    "tryAgain": "Try again",
+    "contactSupport": "Contact support"
+  },
+  
+  "forms": {
+    "weddingDate": "Wedding Date",
+    "selectDate": "Select date",
+    "weddingLocation": "Wedding Location",
+    "selectLocation": "Select location",
+    "budgetAmount": "Budget Amount",
+    "enterAmount": "Enter amount",
+    "weddingType": "Wedding Type",
+    "mixed": "Mixed",
+    "nonMixed": "Non-Mixed",
+    "guestCount": "Expected Guest Count",
+    "enterGuestCount": "Enter number of guests",
+    "specialRequests": "Special Requests",
+    "additionalNotes": "Additional notes about your celebration...",
+    "contactInfo": "Contact Information",
+    "fullName": "Full Name",
+    "email": "Email Address",
+    "phone": "Phone Number"
+  },
+  
+  "vendor": {
+    "name": "Vendor Name",
+    "location": "Location", 
+    "price": "Price",
+    "contact": "Contact",
+    "rating": "Rating",
+    "reviews": "Reviews",
+    "description": "Description",
+    "services": "Services Offered",
+    "availability": "Availability",
+    "portfolio": "Portfolio",
+    "bookNow": "Book Now",
+    "getQuote": "Get Quote",
+    "viewProfile": "View Profile",
+    "contactVendor": "Contact Vendor",
+    "saveVendor": "Save to Favorites",
+    "shareVendor": "Share Vendor"
+  },
+  
+  "cities": {
+    "Jerusalem": "Jerusalem",
+    "Al-Eizariya": "Al-Eizariya", 
+    "Al-Ram": "Al-Ram",
+    "Hebron": "Hebron",
+    "Bethlehem": "Bethlehem",
+    "Beit Jala": "Beit Jala"
+  },
+  
+  "months": {
+    "january": "January",
+    "february": "February", 
+    "march": "March",
+    "april": "April",
+    "may": "May",
+    "june": "June",
+    "july": "July",
+    "august": "August",
+    "september": "September",
+    "october": "October",
+    "november": "November",
+    "december": "December"
+  },
+  
+  "notifications": {
+    "serviceAdded": "Service added to your wedding plan successfully!",
+    "serviceRemoved": "Service removed from your wedding plan.",
+    "budgetUpdated": "Your wedding budget has been updated.",
+    "planSaved": "Your wedding plan has been saved.",
+    "planShared": "Wedding plan shared successfully!",
+    "vendorContacted": "Vendor has been contacted. They will respond soon.",
+    "reminderSet": "Planning reminder has been set.",
+    "traditionAdded": "Tradition added to your wedding celebration.",
+    "setupComplete": "Wedding setup complete! Welcome to Farha.",
+    "languageChanged": "Language changed successfully.",
+    "profileUpdated": "Your profile has been updated."
+  },
+  
+  "errors": {
+    "networkError": "Network connection error. Please check your internet connection.",
+    "serviceUnavailable": "Service temporarily unavailable. Please try again later.",
+    "invalidInput": "Please check your input and try again.",
+    "budgetExceeded": "This selection would exceed your budget. Please adjust your choices.",
+    "dateInPast": "Please select a future date for your wedding.",
+    "requiredField": "This field is required.",
+    "invalidEmail": "Please enter a valid email address.",
+    "invalidPhone": "Please enter a valid phone number.",
+    "saveFailed": "Failed to save changes. Please try again.",
+    "loadFailed": "Failed to load data. Please refresh and try again."
+  }
+}
